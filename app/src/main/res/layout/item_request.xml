@@ -1,0 +1,46 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="@android:color/white"
+    android:layout_margin="6dp"
+    android:elevation="4dp">
+
+    <TextView
+        android:id="@+id/requestUsername"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="User: "
+        android:textStyle="bold"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/requestService"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Service: "
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/requestType"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Type: "
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/requestDescription"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Problem: "
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/requestUrgency"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Urgency: "
+        android:textSize="14sp"
+        android:textColor="@android:color/holo_red_dark"/>
+</LinearLayout>

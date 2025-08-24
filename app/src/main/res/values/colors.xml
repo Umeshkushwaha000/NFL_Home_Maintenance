@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Basic colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- NFL Maintenance App Theme Colors -->
+    <color name="primary">#388E3C</color>  <!-- Green from your title -->
+    <color name="primary_dark">#2E7D32</color>
+    <color name="primary_light">#C8E6C9</color>
+
+    <!-- Service category colors -->
+    <color name="plumbing">#2196F3</color>  <!-- Blue -->
+    <color name="electrical">#FFC107</color> <!-- Amber -->
+    <color name="ac">#03A9F4</color>       <!-- Light Blue -->
+    <color name="other">#9C27B0</color>    <!-- Purple -->
+
+    <!-- Text colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+
+    <!-- Background colors -->
+    <color name="background">#FFFFFF</color>
+    <color name="card_background">#FFF5F5F5</color>
+
+    <!-- Status colors -->
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FF9800</color>
+    <color name="error">#F44336</color>
+
+    <color name="primary_color">#2196F3</color>
+
+    <color name="purple_500">#673AB7</color>
+    <color name="gray_300">#E0E0E0</color>
+    <color name="gray_600">#757575</color>
+
+
+
+</resources>

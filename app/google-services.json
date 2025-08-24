@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "495897911140",
+    "project_id": "new-nfl",
+    "storage_bucket": "new-nfl.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:495897911140:android:f4d81657f691019f296471",
+        "android_client_info": {
+          "package_name": "com.example.nflhome"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCppzRzixY7gWvsavDBSiLdWU4CUCIfFw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

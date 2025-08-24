@@ -1,0 +1,8 @@
+<resources>
+    <string name="nfl_home_maintenance">NFL HOME MAINTENANCE</string>
+    <string name="plumbing">PLUMBING</string>
+    <string name="electrical">ELECTRICAL</string>
+    <string name="ac">AC</string>
+    <string name="other">OTHER</string>
+    <string name="view_requests">VIEW REQUESTS</string>
+</resources>
